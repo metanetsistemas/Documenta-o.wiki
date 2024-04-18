@@ -1,4 +1,3 @@
-Welcome to the Documenta-o wiki!
 # Funcionalidade de Processar entrada de mercadoria com o valor pago (Boleto) maior ou menor que o valor da nota.
 ## 1º Verificar a configuração se deve ou não considerar o valor no preço de custo.
 ### Utilitários -> Configurações -> Estoque -> Entradas -> Aba Cálculo de custo e compra
