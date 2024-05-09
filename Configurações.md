@@ -12,4 +12,4 @@
 > Caso está opção esteja marcada, o sistema irá considerar o crédito PIS/COFINS no calculo de custo caso tenha. O sistema sempre **DEBITA** o crédito do custo e não creditar.
 **Considerar Crédito com ICMS no cálculo de custo**
 > Caso está opção esteja marcada, o sistema irá considerar o crédito ICMS NORMAL no calculo do custo caso tenha. O sistema sempre **DEBITA** o crédito do custo e não credita.
-
+### Considerações Sobre o Custo
