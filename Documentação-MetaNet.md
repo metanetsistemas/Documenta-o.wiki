@@ -1,1 +1,1 @@
-# Bem vindo a documentação de algumas funcionalidades do MetaNet.
+# Bem vindo a documentação MetaNet.
