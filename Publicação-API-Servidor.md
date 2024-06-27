@@ -1,6 +1,9 @@
 # Descrição
 Par hospedar múltiplas APIs em um mesmo servidor IIS (Internet Information Services), você pode utilizar portas diferentes para cada API. Isso é feito durante a configuração de cada site no IIS, onde você associa cada site a uma porta específica.
 
+Sempre Adicionar o redirecionamento http na porta 80 e colocar a porta localhost como desejar 81,82,83... etc.
+Sempre adicionar o redirecionamento https na porta 443
+
 Aqui estão os passos básicos para configurar múltiplas APIs no IIS utilizando portas diferentes:
 
 1. ### Adicionar um Novo Site no IIS:
